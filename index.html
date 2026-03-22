@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <title>Mohit Cafes Chain — Social Board</title>
+  <meta name="description" content="Interactive social concept board for Mohit Cafes Chain">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    window.__CLIENT__ = {"clientName":"Mohit Cafes Chain","clientSlug":"mohit-cafes-chain","domain":"mohitcafes.com","logo":"assets/logo.svg","colors":["#FFD700","#4CAF50","#AED581"],"fonts":{"heading":"Raleway","body":"Raleway"},"posts":8,"ratios":["1:1","4:5"]};
+    window.__CONCEPTS__ = {"clientSlug":"mohit-cafes-chain","clientName":"Mohit Cafes Chain","generatedAt":"2026-03-23T01:51:00Z","concepts":[{"id":"concept-1","title":"Morning Coffee Ritual","description":"A steaming cup of artisan coffee on a rustic wooden table, bathed in golden morning sunlight streaming through a cafe window. Warm and inviting atmosphere.","ratio":"1:1","colorPalette":["#FFD700","#4CAF50","#AED581"],"mood":"Warm, cozy, energizing","tags":["coffee","morning","artisan","cafe"]},{"id":"concept-2","title":"Fresh Pastry Display","description":"An array of freshly baked croissants, danishes, and muffins arranged beautifully on a marble counter. Steam rising, golden crusts glistening.","ratio":"4:5","colorPalette":["#FFD700","#AED581","#4CAF50"],"mood":"Appetizing, fresh, artisanal","tags":["pastry","bakery","fresh","breakfast"]},{"id":"concept-3","title":"Latte Art Perfection","description":"Close-up of intricate latte art in a ceramic cup, surrounded by coffee beans and green plant accents. Perfect for coffee lovers.","ratio":"1:1","colorPalette":["#FFD700","#4CAF50","#FFFFFF"],"mood":"Artistic, calming, premium","tags":["latte","latte-art","coffee","aesthetic"]},{"id":"concept-4","title":"Cozy Cafe Corner","description":"A inviting corner of the cafe with plush seating, warm lighting, hanging plants, and a person enjoying their coffee while reading.","ratio":"4:5","colorPalette":["#AED581","#FFD700","#4CAF50"],"mood":"Cozy, relaxing, welcoming","tags":["interior","cozy","lifestyle","relaxation"]},{"id":"concept-5","title":"Avocado Toast Special","description":"Overhead shot of gourmet avocado toast topped with poached egg, microgreens, and chili flakes on artisan sourdough. Vibrant and healthy.","ratio":"1:1","colorPalette":["#4CAF50","#AED581","#FFD700"],"mood":"Fresh, healthy, vibrant","tags":["food","avocado","healthy","brunch"]},{"id":"concept-6","title":"Barista in Action","description":"A skilled barista pouring steamed milk into espresso, captured mid-pour with the stream creating beautiful patterns. Professional and dynamic.","ratio":"4:5","colorPalette":["#FFD700","#4CAF50","#AED581"],"mood":"Professional, skillful, authentic","tags":["barista","craft","behind-the-scenes","expertise"]},{"id":"concept-7","title":"Outdoor Patio Vibes","description":"Charming outdoor seating area with string lights, potted plants, and customers enjoying their drinks on a sunny afternoon. Community feel.","ratio":"1:1","colorPalette":["#AED581","#FFD700","#4CAF50"],"mood":"Sunny, social, inviting","tags":["outdoor","patio","community","summer"]},{"id":"concept-8","title":"Signature Cold Brew","description":"Elegant tall glass of cold brew coffee with ice cubes, garnished with a sprig of mint and served on a wooden board. Refreshing summer drink.","ratio":"4:5","colorPalette":["#4CAF50","#FFD700","#AED581"],"mood":"Refreshing, cool, sophisticated","tags":["cold-brew","summer","refreshing","signature"]}]};
+  </script>
+</head>
+<body>
+  <header class="header">
+    <div class="brand-block">
+      <div class="brand-mark">
+        <img src="assets/logo.svg" alt="Mohit Cafes Chain logo" class="logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+        <div class="logo-fallback" aria-hidden="true">MC</div>
+      </div>
+      <div class="brand-copy">
+        <span class="brand-label">Mohit Cafes Chain</span>
+        <span class="brand-domain">mohitcafes.com</span>
+      </div>
+    </div>
+
+    <div class="header-actions">
+      <div class="ratio-toggle" role="group" aria-label="Select export ratio">
+        <button class="ratio-btn active" data-ratio="1:1">1:1</button>
+        <button class="ratio-btn" data-ratio="4:5">4:5</button>
+      </div>
+      <button class="download-all-btn" id="downloadAllBtn">Download All</button>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="grid" id="postGrid" aria-live="polite"></section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Mohit Cafes Chain. All rights reserved.</p>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+  <script src="render.js"></script>
+</body>
+</html>
